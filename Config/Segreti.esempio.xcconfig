@@ -1,0 +1,22 @@
+// Example of the local secrets file. Copy it to Config/Segreti.xcconfig (excluded from git)
+// and write the real values there. Never put real values in this file: the repository is public.
+//
+// The key names are provisional: prototypes P4 and P1 (Step 1) will fix them.
+// No target references an xcconfig file yet, so the project builds without Config/Segreti.xcconfig.
+// When a base configuration is added, include it with `#include? "Segreti.xcconfig"`
+// (the `?` keeps the build working when the file is missing).
+//
+// Note: in an xcconfig file `//` starts a comment, so a value with `://` must be written
+// as `msauth.$(PRODUCT_BUNDLE_IDENTIFIER):/$()/auth` or similar.
+
+// Microsoft app (client) identifier, from the Entra ID app registration.
+PROGECTA_MS_CLIENT_ID = 00000000-0000-0000-0000-000000000000
+
+// Microsoft tenant identifier.
+PROGECTA_MS_TENANT_ID = 00000000-0000-0000-0000-000000000000
+
+// Redirect address registered for the app.
+PROGECTA_MS_REDIRECT_URI = msauth.esempio.segnaposto:/$()/auth
+
+// iCloud container.
+PROGECTA_ICLOUD_CONTAINER = iCloud.esempio.segnaposto

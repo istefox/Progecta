@@ -1,0 +1,9 @@
+# Example of the local list .nomi-vietati.txt (excluded from git).
+# Copy this file to .nomi-vietati.txt and replace the entries below with the real names of
+# customers, suppliers and people, and their mail domains: one entry per line, at least
+# 3 characters. Empty lines and lines starting with '#' are ignored.
+# The three entries below are invented. Strumenti/controlla-nomi.sh also reads this file:
+# an unedited copy of it reports this file itself.
+Ditta Immaginaria Esempio
+Cognomeinventato
+dominio-inventato.example
