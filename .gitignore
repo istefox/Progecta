@@ -1,0 +1,32 @@
+# File interni con nomi di clienti: non pubblicare
+docs/interno-*
+.mcp.json
+.agentsroom/handoff-transcript-*.txt
+.agentsroom/handoff-summary-*.md
+.agentsroom/fork-context-*.txt
+.agentsroom/transfer-context-*.txt
+.agentsroom/handoff-context-*.txt
+
+# Agent tooling state: never committed
+.agentsroom/
+.claude/
+
+# Real test files from Stefano's Mac (prompt §2 rule 5)
+Test/Fixture/reali/
+
+# Local list of real names read by Strumenti/controlla-nomi.sh
+.nomi-vietati.txt
+
+# Secrets (prompt §2 rule 3); the tracked template is Config/Segreti.esempio.xcconfig
+Config/Segreti.xcconfig
+
+# Xcode and Swift Package Manager build products
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+.build/
+.swiftpm/
+
+# System files
+.DS_Store
