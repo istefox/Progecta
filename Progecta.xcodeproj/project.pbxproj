@@ -1,0 +1,469 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+/* Begin PBXBuildFile section */
+		A1B2C3D4E5F600000000012C /* Dominio in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F60000000000C8 /* Dominio */; };
+		A1B2C3D4E5F600000000012D /* Archivio in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F60000000000C9 /* Archivio */; };
+		A1B2C3D4E5F600000000012E /* Sincronizzazione in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F60000000000CA /* Sincronizzazione */; };
+		A1B2C3D4E5F600000000012F /* Importazione in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F60000000000CB /* Importazione */; };
+		A1B2C3D4E5F6000000000130 /* Posta in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F60000000000CC /* Posta */; };
+		A1B2C3D4E5F6000000000131 /* Voce in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F60000000000CD /* Voce */; };
+		A1B2C3D4E5F6000000000132 /* Assistente in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F60000000000CE /* Assistente */; };
+		A1B2C3D4E5F6000000000133 /* Esportazioni in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F60000000000CF /* Esportazioni */; };
+		A1B2C3D4E5F6000000000134 /* Interfaccia in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F60000000000D0 /* Interfaccia */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A1B2C3D4E5F6000000000006 /* Progecta.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Progecta.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B2C3D4E5F6000000000007 /* ProgectaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ProgectaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A1B2C3D4E5F6000000000004 /* App */ = {isa = PBXFileSystemSynchronizedRootGroup; path = App; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000000005 /* ProgectaTests */ = {isa = PBXFileSystemSynchronizedRootGroup; name = ProgectaTests; path = Test/ProgectaTests; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A1B2C3D4E5F6000000000015 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C3D4E5F600000000012C /* Dominio in Frameworks */,
+				A1B2C3D4E5F600000000012D /* Archivio in Frameworks */,
+				A1B2C3D4E5F600000000012E /* Sincronizzazione in Frameworks */,
+				A1B2C3D4E5F600000000012F /* Importazione in Frameworks */,
+				A1B2C3D4E5F6000000000130 /* Posta in Frameworks */,
+				A1B2C3D4E5F6000000000131 /* Voce in Frameworks */,
+				A1B2C3D4E5F6000000000132 /* Assistente in Frameworks */,
+				A1B2C3D4E5F6000000000133 /* Esportazioni in Frameworks */,
+				A1B2C3D4E5F6000000000134 /* Interfaccia in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C3D4E5F6000000000018 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A1B2C3D4E5F6000000000002 = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D4E5F6000000000004 /* App */,
+				A1B2C3D4E5F6000000000005 /* ProgectaTests */,
+				A1B2C3D4E5F6000000000028 /* Pacchetti */,
+				A1B2C3D4E5F6000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A1B2C3D4E5F6000000000028 /* Pacchetti */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Pacchetti;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4E5F6000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D4E5F6000000000006 /* Progecta.app */,
+				A1B2C3D4E5F6000000000007 /* ProgectaTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A1B2C3D4E5F600000000000A /* Progecta */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1B2C3D4E5F6000000000021 /* Build configuration list for PBXNativeTarget "Progecta" */;
+			buildPhases = (
+				A1B2C3D4E5F6000000000014 /* Sources */,
+				A1B2C3D4E5F6000000000015 /* Frameworks */,
+				A1B2C3D4E5F6000000000016 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A1B2C3D4E5F6000000000004 /* App */,
+			);
+			name = Progecta;
+			packageProductDependencies = (
+				A1B2C3D4E5F60000000000C8 /* Dominio */,
+				A1B2C3D4E5F60000000000C9 /* Archivio */,
+				A1B2C3D4E5F60000000000CA /* Sincronizzazione */,
+				A1B2C3D4E5F60000000000CB /* Importazione */,
+				A1B2C3D4E5F60000000000CC /* Posta */,
+				A1B2C3D4E5F60000000000CD /* Voce */,
+				A1B2C3D4E5F60000000000CE /* Assistente */,
+				A1B2C3D4E5F60000000000CF /* Esportazioni */,
+				A1B2C3D4E5F60000000000D0 /* Interfaccia */,
+			);
+			productName = Progecta;
+			productReference = A1B2C3D4E5F6000000000006 /* Progecta.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A1B2C3D4E5F600000000000B /* ProgectaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1B2C3D4E5F6000000000024 /* Build configuration list for PBXNativeTarget "ProgectaTests" */;
+			buildPhases = (
+				A1B2C3D4E5F6000000000017 /* Sources */,
+				A1B2C3D4E5F6000000000018 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A1B2C3D4E5F6000000000005 /* ProgectaTests */,
+			);
+			name = ProgectaTests;
+			packageProductDependencies = (
+			);
+			productName = ProgectaTests;
+			productReference = A1B2C3D4E5F6000000000007 /* ProgectaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1B2C3D4E5F6000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					A1B2C3D4E5F600000000000A = {
+						CreatedOnToolsVersion = 27.2;
+					};
+					A1B2C3D4E5F600000000000B = {
+						CreatedOnToolsVersion = 27.2;
+					};
+				};
+			};
+			buildConfigurationList = A1B2C3D4E5F600000000001E /* Build configuration list for PBXProject "Progecta" */;
+			developmentRegion = it;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				it,
+				Base,
+			);
+			mainGroup = A1B2C3D4E5F6000000000002;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A1B2C3D4E5F6000000000064 /* XCLocalSwiftPackageReference "Pacchetti/Dominio" */,
+				A1B2C3D4E5F6000000000065 /* XCLocalSwiftPackageReference "Pacchetti/Archivio" */,
+				A1B2C3D4E5F6000000000066 /* XCLocalSwiftPackageReference "Pacchetti/Sincronizzazione" */,
+				A1B2C3D4E5F6000000000067 /* XCLocalSwiftPackageReference "Pacchetti/Importazione" */,
+				A1B2C3D4E5F6000000000068 /* XCLocalSwiftPackageReference "Pacchetti/Posta" */,
+				A1B2C3D4E5F6000000000069 /* XCLocalSwiftPackageReference "Pacchetti/Voce" */,
+				A1B2C3D4E5F600000000006A /* XCLocalSwiftPackageReference "Pacchetti/Assistente" */,
+				A1B2C3D4E5F600000000006B /* XCLocalSwiftPackageReference "Pacchetti/Esportazioni" */,
+				A1B2C3D4E5F600000000006C /* XCLocalSwiftPackageReference "Pacchetti/Interfaccia" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A1B2C3D4E5F6000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1B2C3D4E5F600000000000A /* Progecta */,
+				A1B2C3D4E5F600000000000B /* ProgectaTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A1B2C3D4E5F6000000000016 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A1B2C3D4E5F6000000000014 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C3D4E5F6000000000017 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A1B2C3D4E5F600000000001F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				SWIFT_VERSION = 6.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A1B2C3D4E5F6000000000020 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				SWIFT_VERSION = 6.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		A1B2C3D4E5F6000000000022 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Progecta;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.progecta.Progecta;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		A1B2C3D4E5F6000000000023 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Progecta;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.progecta.Progecta;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+		A1B2C3D4E5F6000000000025 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.progecta.ProgectaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		A1B2C3D4E5F6000000000026 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.progecta.ProgectaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A1B2C3D4E5F600000000001E /* Build configuration list for PBXProject "Progecta" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B2C3D4E5F600000000001F /* Debug */,
+				A1B2C3D4E5F6000000000020 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1B2C3D4E5F6000000000021 /* Build configuration list for PBXNativeTarget "Progecta" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B2C3D4E5F6000000000022 /* Debug */,
+				A1B2C3D4E5F6000000000023 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1B2C3D4E5F6000000000024 /* Build configuration list for PBXNativeTarget "ProgectaTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B2C3D4E5F6000000000025 /* Debug */,
+				A1B2C3D4E5F6000000000026 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A1B2C3D4E5F6000000000064 /* XCLocalSwiftPackageReference "Pacchetti/Dominio" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Pacchetti/Dominio;
+		};
+		A1B2C3D4E5F6000000000065 /* XCLocalSwiftPackageReference "Pacchetti/Archivio" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Pacchetti/Archivio;
+		};
+		A1B2C3D4E5F6000000000066 /* XCLocalSwiftPackageReference "Pacchetti/Sincronizzazione" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Pacchetti/Sincronizzazione;
+		};
+		A1B2C3D4E5F6000000000067 /* XCLocalSwiftPackageReference "Pacchetti/Importazione" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Pacchetti/Importazione;
+		};
+		A1B2C3D4E5F6000000000068 /* XCLocalSwiftPackageReference "Pacchetti/Posta" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Pacchetti/Posta;
+		};
+		A1B2C3D4E5F6000000000069 /* XCLocalSwiftPackageReference "Pacchetti/Voce" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Pacchetti/Voce;
+		};
+		A1B2C3D4E5F600000000006A /* XCLocalSwiftPackageReference "Pacchetti/Assistente" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Pacchetti/Assistente;
+		};
+		A1B2C3D4E5F600000000006B /* XCLocalSwiftPackageReference "Pacchetti/Esportazioni" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Pacchetti/Esportazioni;
+		};
+		A1B2C3D4E5F600000000006C /* XCLocalSwiftPackageReference "Pacchetti/Interfaccia" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Pacchetti/Interfaccia;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A1B2C3D4E5F60000000000C8 /* Dominio */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Dominio;
+		};
+		A1B2C3D4E5F60000000000C9 /* Archivio */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Archivio;
+		};
+		A1B2C3D4E5F60000000000CA /* Sincronizzazione */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Sincronizzazione;
+		};
+		A1B2C3D4E5F60000000000CB /* Importazione */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Importazione;
+		};
+		A1B2C3D4E5F60000000000CC /* Posta */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Posta;
+		};
+		A1B2C3D4E5F60000000000CD /* Voce */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Voce;
+		};
+		A1B2C3D4E5F60000000000CE /* Assistente */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Assistente;
+		};
+		A1B2C3D4E5F60000000000CF /* Esportazioni */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Esportazioni;
+		};
+		A1B2C3D4E5F60000000000D0 /* Interfaccia */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Interfaccia;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A1B2C3D4E5F6000000000001 /* Project object */;
+}
