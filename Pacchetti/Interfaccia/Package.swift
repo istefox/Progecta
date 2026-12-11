@@ -4,6 +4,7 @@ import PackageDescription
 
 let package = Package(
     name: "Interfaccia",
+    defaultLocalization: "it",
     platforms: [.macOS(.v26), .iOS(.v26)],
     products: [
         .library(name: "Interfaccia", targets: ["Interfaccia"]),
@@ -18,6 +19,8 @@ let package = Package(
                 "Dominio",
             ],
             resources: [
+                // Colour asset catalog (ticket 0.6) and Italian string catalog
+                // `Localizable.xcstrings` (ticket 0.7).
                 .process("Risorse"),
             ]
         ),
