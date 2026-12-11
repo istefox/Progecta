@@ -35,6 +35,63 @@ private let vociAttese: [(String, String)] = [
     ("formattatori.giro", "giro %lld"),
 ]
 
+/// Entries added by ticket 0.8: empty states and buttons decided on 10/12/2026, "Posta non
+/// collegata" of mockup B2, menu commands.
+private let vociPassoZero: [(String, String)] = [
+    ("barraLaterale.postaNonCollegata", "Posta non collegata"),
+    ("comandi.ispettore", "Ispettore"),
+    ("comandi.chiudi", "Chiudi"),
+    ("statoVuoto.oggi", "Niente in sospeso."),
+    ("statoVuoto.oggi.sincronizzazione", "Niente in sospeso. Ultima sincronizzazione posta: %@."),
+    ("statoVuoto.pratiche", "Nessuna pratica. Creane una, oppure trascina qui una mail o un file."),
+    ("statoVuoto.pratiche.filtro", "Nessuna pratica corrisponde al filtro."),
+    ("statoVuoto.inArrivo.posta", "Niente da assegnare. Ultima sincronizzazione posta: %@."),
+    ("statoVuoto.inArrivo.postaNonCollegata", "La posta non è collegata."),
+    ("statoVuoto.inArrivo.catture", "Nessuna cattura da classificare."),
+    ("statoVuoto.inArrivo.registrazioni", "Nessuna registrazione da collegare."),
+    ("statoVuoto.avanzamento", "Nessuna pratica da mostrare."),
+    ("statoVuoto.avanzamento.filtri", "Nessuna pratica corrisponde ai filtri."),
+    ("statoVuoto.registroInvii", "Nessun invio registrato. Gli invii compaiono qui quando li confermi in una pratica."),
+    ("statoVuoto.registroInvii.filtri", "Nessun invio corrisponde ai filtri."),
+    ("statoVuoto.daRiconfermare", "Niente da riconfermare."),
+    ("statoVuoto.cartaNonAllineata", "Tutti i disegni in reparto corrispondono alla revisione approvata."),
+    ("statoVuoto.catalogo", "Il catalogo è vuoto. Importa i prodotti da Vibiso o da un CSV, oppure creane uno."),
+    ("statoVuoto.anagrafiche.clienti", "Nessun cliente."),
+    ("statoVuoto.anagrafiche.contatti", "Nessun contatto."),
+    ("statoVuoto.anagrafiche.colleghi", "Nessun collega."),
+    ("statoVuoto.anagrafiche.fornitori", "Nessun fornitore."),
+    ("statoVuoto.cestino", "Il cestino è vuoto. Gli elementi eliminati restano qui 30 giorni."),
+    ("statoVuoto.ricercaGlobale", "Nessun risultato."),
+    ("pulsanti.nuovaPratica", "Nuova pratica"),
+    ("pulsanti.mostraTutteLeAperte", "Mostra tutte le aperte"),
+    ("pulsanti.sincronizzaPostaOra", "Sincronizza posta ora"),
+    ("pulsanti.apriImpostazioni", "Apri Impostazioni"),
+    ("pulsanti.azzeraFiltri", "Azzera filtri"),
+    ("pulsanti.importaDaVibiso", "Importa da Vibiso"),
+    ("pulsanti.nuovo", "Nuovo"),
+]
+
+@Suite("Step 0 texts of ticket 0.8")
+struct TestiPassoZeroTests {
+    @Test("The compiled catalog holds every empty-state, button and command text", arguments: vociPassoZero)
+    func vociDelCatalogo(chiave: String, testo: String) {
+        #expect(dalCatalogo(chiave) == testo)
+    }
+
+    @Test("Accessors resolve to the catalog text, with the sync time in place")
+    func accessori() {
+        #expect(Testi.risolvi(Testi.StatiVuoti.oggi) == "Niente in sospeso.")
+        #expect(Testi.risolvi(Testi.StatiVuoti.oggi(ultimaSincronizzazione: "09:41"))
+            == "Niente in sospeso. Ultima sincronizzazione posta: 09:41.")
+        #expect(Testi.risolvi(Testi.StatiVuoti.inArrivoPosta(ultimaSincronizzazione: "09:41"))
+            == "Niente da assegnare. Ultima sincronizzazione posta: 09:41.")
+        #expect(Testi.risolvi(Testi.StatiVuoti.cestino) == "Il cestino è vuoto. Gli elementi eliminati restano qui 30 giorni.")
+        #expect(Testi.risolvi(Testi.Pulsanti.nuovaPratica) == "Nuova pratica")
+        #expect(Testi.risolvi(Testi.Comandi.ispettore) == "Ispettore")
+        #expect(Testi.risolvi(Testi.BarraLaterale.postaNonCollegata) == "Posta non collegata")
+    }
+}
+
 @Suite("Italian string catalog")
 struct CatalogoTests {
     @Test("The compiled catalog holds every entry of point 3 with the exact words", arguments: vociAttese)
