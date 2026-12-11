@@ -28,4 +28,16 @@ enum DisposizioneFinestra: Hashable, Sendable {
         guard classe != .compatta else { return .dueColonne }
         return dimensione.width > dimensione.height ? .treColonne : .dueColonne
     }
+
+    /// Whether a change the system writes through the inspector column (`.inspector`) is the
+    /// user's choice and goes to the navigation model.
+    ///
+    /// Mac: yes, as before ticket 0.9c. iPad: never. The toolbar button and Cmd+I change the
+    /// model directly, not through the column; and when the iPad turns, the column writes
+    /// `false` before the window reports its new size, while the layout still reads three
+    /// columns (seen on the iPad Pro 13-inch simulator, iOS 27.2): accepting it would close
+    /// the inspector at every rotation (ticket 0.9c).
+    static func colonnaIspettoreDecide(piattaforma: Piattaforma, disposizione: DisposizioneFinestra) -> Bool {
+        piattaforma == .mac && disposizione == .treColonne
+    }
 }

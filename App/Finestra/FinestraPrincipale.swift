@@ -86,13 +86,16 @@ struct FinestraPrincipale: View {
         }
     }
 
-    /// Inspector as third column: three columns only. Writes back only in that layout, so the
-    /// switch to two columns never closes it (there the bottom panel shows the same state).
+    /// Inspector as third column: three columns only. Writes back only on Mac
+    /// (`colonnaIspettoreDecide`): on iPad the column closes itself while the device turns,
+    /// before the new size is known, and the model must keep the inspector open (ticket 0.9c).
     private var ispettoreInColonna: Binding<Bool> {
         Binding {
             navigazione.ispettoreAperto && disposizione == .treColonne
         } set: { aperto in
-            if disposizione == .treColonne { navigazione.ispettoreAperto = aperto }
+            if DisposizioneFinestra.colonnaIspettoreDecide(piattaforma: .corrente, disposizione: disposizione) {
+                navigazione.ispettoreAperto = aperto
+            }
         }
     }
 

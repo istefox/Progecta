@@ -115,4 +115,16 @@ struct DisposizioneFinestraTests {
     func ipadAffiancato() {
         #expect(DisposizioneFinestra.per(piattaforma: .ipad, classe: .regolare, dimensione: CGSize(width: 910, height: 1032)) == .dueColonne)
     }
+
+    @Test("Mac: changes written by the inspector column reach the model, as before 0.9c")
+    func colonnaIspettoreMac() {
+        #expect(DisposizioneFinestra.colonnaIspettoreDecide(piattaforma: .mac, disposizione: .treColonne))
+    }
+
+    @Test("iPad: the column closing itself while turning never closes the inspector (0.9c)")
+    func colonnaIspettoreIpad() {
+        // Landscape to portrait: the column writes false while the layout still reads three columns.
+        #expect(!DisposizioneFinestra.colonnaIspettoreDecide(piattaforma: .ipad, disposizione: .treColonne))
+        #expect(!DisposizioneFinestra.colonnaIspettoreDecide(piattaforma: .ipad, disposizione: .dueColonne))
+    }
 }
