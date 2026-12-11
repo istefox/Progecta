@@ -138,15 +138,19 @@ private let radiceColori = URL(filePath: #filePath)
 /// Folders holding Swift source.
 private let cartelleSorgenti = ["App", "Pacchetti", "Estensioni", "Prototipi", "Test", "Strumenti"]
 
-private func sorgentiSwift() -> [String] {
-    cartelleSorgenti.flatMap { cartella -> [String] in
-        let url = radiceColori.appending(path: cartella)
+/// Repository-relative paths of the Swift sources under `radice`. Root and enumerated files
+/// are both resolved through symbolic links first: under a linked root (`/tmp` is
+/// `/private/tmp`) the enumerator can return the resolved form, and the prefixes must match.
+private func sorgentiSwift(in radice: URL = radiceColori) -> [String] {
+    let radiceRisolta = radice.resolvingSymlinksInPath()
+    return cartelleSorgenti.flatMap { cartella -> [String] in
+        let url = radice.appending(path: cartella)
         guard let elenco = FileManager.default.enumerator(at: url, includingPropertiesForKeys: nil) else {
             return []
         }
         return elenco.compactMap { $0 as? URL }
             .filter { $0.pathExtension == "swift" && !$0.path.contains("/.build/") }
-            .map { String($0.path.dropFirst(radiceColori.path.count + 1)) }
+            .map { String($0.resolvingSymlinksInPath().path.dropFirst(radiceRisolta.path.count + 1)) }
     }
     .sorted()
 }
@@ -174,6 +178,22 @@ struct ControlloColoriTests {
         for percorso in ControlloColori.eccezioni(try leggi("Strumenti/eccezioni-colori.txt")) {
             #expect(file.contains(percorso), "\(percorso) in eccezioni-colori.txt does not exist")
         }
+    }
+
+    @Test("Source paths stay repository-relative when the root is reached through a symbolic link")
+    func radiceDietroLinkSimbolico() throws {
+        let cartella = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString)
+        try FileManager.default.createDirectory(at: cartella, withIntermediateDirectories: true)
+        let link = cartella.appending(path: "radice")
+        try FileManager.default.createSymbolicLink(at: link, withDestinationURL: radiceColori)
+        // Never a recursive removal next to a link to the repository: unlink, then rmdir.
+        defer {
+            unlink(link.path)
+            rmdir(cartella.path)
+        }
+        let file = sorgentiSwift(in: link)
+        #expect(file.contains("Pacchetti/Interfaccia/Sources/Interfaccia/Gettoni/Colori.swift"))
+        #expect(file == sorgentiSwift())
     }
 }
 
