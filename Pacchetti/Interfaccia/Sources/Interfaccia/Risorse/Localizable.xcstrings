@@ -181,14 +181,74 @@
         }
       }
     },
-    "barraStrumenti.cattura" : {
-      "comment" : "Toolbar button (proposal §3.3)",
+    "barraStrumenti.aiuto.cattura" : {
+      "comment" : "Tooltip of the Cattura button (mockup B3)",
       "extractionState" : "manual",
       "localizations" : {
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "+ Cattura"
+            "value" : "Cattura (Cmd+N)"
+          }
+        }
+      }
+    },
+    "barraStrumenti.aiuto.cerca" : {
+      "comment" : "Tooltip of the toolbar search field (mockup B3)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cerca (Cmd+F)"
+          }
+        }
+      }
+    },
+    "barraStrumenti.aiuto.ispettore" : {
+      "comment" : "Tooltip of the inspector button (mockup B3)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ispettore (Cmd+I)"
+          }
+        }
+      }
+    },
+    "barraStrumenti.aiuto.registraInvio" : {
+      "comment" : "Tooltip of the Registra invio button (mockup B3)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registra invio (Cmd+Maiusc+I)"
+          }
+        }
+      }
+    },
+    "barraStrumenti.aiuto.telefonata" : {
+      "comment" : "Tooltip of the microphone button (mockup B3)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Telefonata (Cmd+Maiusc+T)"
+          }
+        }
+      }
+    },
+    "barraStrumenti.cattura" : {
+      "comment" : "Toolbar button (proposal §3.3); the plus comes from the icon (decision D4 of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cattura"
           }
         }
       }
@@ -205,6 +265,66 @@
         }
       }
     },
+    "barraStrumenti.cerca.scorciatoia" : {
+      "comment" : "Shortcut written on the right of the toolbar search field (mockup B3)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cmd+F"
+          }
+        }
+      }
+    },
+    "barraStrumenti.icloud" : {
+      "comment" : "Toolbar iCloud indicator, tooltip and VoiceOver name (proposal §3.3)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud"
+          }
+        }
+      }
+    },
+    "barraStrumenti.icloud.nonAttivo" : {
+      "comment" : "VoiceOver state of the iCloud indicator in Step 0 (decision D2 of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud non attivo"
+          }
+        }
+      }
+    },
+    "barraStrumenti.posta" : {
+      "comment" : "Toolbar mail indicator, tooltip and VoiceOver name (proposal §3.3)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Posta"
+          }
+        }
+      }
+    },
+    "barraStrumenti.posta.nonCollegata" : {
+      "comment" : "VoiceOver state of the mail indicator in Step 0 (decision D2 of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Posta non collegata"
+          }
+        }
+      }
+    },
     "barraStrumenti.registraInvio" : {
       "comment" : "Toolbar button (proposal §3.3)",
       "extractionState" : "manual",
@@ -213,6 +333,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Registra invio"
+          }
+        }
+      }
+    },
+    "barraStrumenti.telefonata" : {
+      "comment" : "Toolbar microphone button, tooltip and VoiceOver name (proposal §3.3)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Telefonata"
           }
         }
       }

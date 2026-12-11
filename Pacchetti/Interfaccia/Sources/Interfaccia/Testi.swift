@@ -116,11 +116,29 @@ public enum Testi {
         public static var nuovo: LocalizedStringResource { voce("pulsanti.nuovo", "Nuovo") }
     }
 
-    /// Toolbar items (proposal §3.3).
+    /// Toolbar items (proposal §3.3, mockup B3). Names are also the VoiceOver names; the `aiuto`
+    /// texts are the tooltips, with the shortcut the item will have (wired in Step 2).
     public enum BarraStrumenti {
         public static var cerca: LocalizedStringResource { voce("barraStrumenti.cerca", "Cerca") }
-        public static var cattura: LocalizedStringResource { voce("barraStrumenti.cattura", "+ Cattura") }
+        /// Decision D4 of 10/12/2026: "Cattura", the plus is the `plus` icon in front.
+        public static var cattura: LocalizedStringResource { voce("barraStrumenti.cattura", "Cattura") }
         public static var registraInvio: LocalizedStringResource { voce("barraStrumenti.registraInvio", "Registra invio") }
+        public static var telefonata: LocalizedStringResource { voce("barraStrumenti.telefonata", "Telefonata") }
+        public static var posta: LocalizedStringResource { voce("barraStrumenti.posta", "Posta") }
+        public static var icloud: LocalizedStringResource { voce("barraStrumenti.icloud", "iCloud") }
+        /// VoiceOver state of the mail indicator in Step 0 (decision D2).
+        public static var postaNonCollegata: LocalizedStringResource { voce("barraStrumenti.posta.nonCollegata", "Posta non collegata") }
+        /// VoiceOver state of the iCloud indicator in Step 0 (decision D2).
+        public static var icloudNonAttivo: LocalizedStringResource { voce("barraStrumenti.icloud.nonAttivo", "iCloud non attivo") }
+        /// Shortcut written inside the search field.
+        public static var scorciatoiaCerca: LocalizedStringResource { voce("barraStrumenti.cerca.scorciatoia", "Cmd+F") }
+        public static var aiutoCerca: LocalizedStringResource { voce("barraStrumenti.aiuto.cerca", "Cerca (Cmd+F)") }
+        public static var aiutoCattura: LocalizedStringResource { voce("barraStrumenti.aiuto.cattura", "Cattura (Cmd+N)") }
+        public static var aiutoRegistraInvio: LocalizedStringResource {
+            voce("barraStrumenti.aiuto.registraInvio", "Registra invio (Cmd+Maiusc+I)")
+        }
+        public static var aiutoTelefonata: LocalizedStringResource { voce("barraStrumenti.aiuto.telefonata", "Telefonata (Cmd+Maiusc+T)") }
+        public static var aiutoIspettore: LocalizedStringResource { voce("barraStrumenti.aiuto.ispettore", "Ispettore (Cmd+I)") }
     }
 
     /// Texts of the formatters in `FormatoItaliano`.

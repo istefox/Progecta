@@ -25,6 +25,13 @@ final class ModelloNavigazione {
         ispettoreAperto = preferenze.object(forKey: Self.chiaveIspettore) as? Bool ?? true
     }
 
+    /// Whether a pratica is open in the content column. Step 2 sets it when a pratica opens;
+    /// in Step 0 no pratica exists, so it stays false. The toolbar reads it for "Registra invio".
+    var dentroUnaPratica = false
+
+    /// What the toolbar needs from navigation.
+    var statoBarraStrumenti: StatoBarraStrumenti { StatoBarraStrumenti(dentroUnaPratica: dentroUnaPratica) }
+
     /// Page shown in the content column.
     var paginaCorrente: Destinazione { selezione ?? .oggi }
 
