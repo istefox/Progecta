@@ -1,0 +1,6 @@
+# Exceptions to the "no hand-written colour" check (Test/ProgectaTests/ControlloColoriTests.swift).
+# The only place for exceptions: one repository-relative path per line, then the reason.
+# Every path must exist; the check fails otherwise.
+
+Test/ProgectaTests/ControlloColoriTests.swift  # the check itself: its patterns and self-tests spell the forbidden forms
+Pacchetti/Interfaccia/Tests/InterfacciaTests/ContrastoTests.swift  # pins the testo-terziario values decided on 10/12/2026
