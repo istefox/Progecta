@@ -53,15 +53,20 @@ public enum Schema {
 
     /// Opens (or creates) the archive at `percorso` and applies the migrations.
     /// Foreign keys are enforced (GRDB `Configuration.foreignKeysEnabled`, default true).
+    ///
+    /// The connection registers the SQL functions of the triggers with no write context: a change
+    /// that needs "adesso" (history, `annotazione`) or the import chain (class D) is refused with an
+    /// `ErroreArchivio`. Writes go through `ArchivioLocale`.
     public static func apriArchivio(percorso: String) throws -> DatabaseQueue {
-        let archivio = try DatabaseQueue(path: percorso)
+        let archivio = try DatabaseQueue(path: percorso, configuration: ArchivioLocale.configurazioneSenzaContesto())
         try Migrazioni.applica(a: archivio)
         return archivio
     }
 
-    /// In-memory archive with the migrations applied, for tests and previews.
+    /// In-memory archive with the migrations applied, for tests and previews. Same rules as
+    /// `apriArchivio(percorso:)`.
     public static func archivioInMemoria() throws -> DatabaseQueue {
-        let archivio = try DatabaseQueue()
+        let archivio = try DatabaseQueue(configuration: ArchivioLocale.configurazioneSenzaContesto())
         try Migrazioni.applica(a: archivio)
         return archivio
     }
