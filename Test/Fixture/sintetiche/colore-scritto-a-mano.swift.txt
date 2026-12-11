@@ -1,0 +1,23 @@
+// Synthetic fixture for ControlloColoriTests: a view that writes its colours by hand.
+// Every marked line must be reported by the colour check. The `.txt` extension keeps it out
+// of the build and out of the repository scan.
+import SwiftUI
+
+let rossoInventato = 0xA1B2C3                                            // hex integer
+
+let letterale = #colorLiteral(red: 0.2, green: 0.4, blue: 0.6, alpha: 1)  // colour literal
+let esplicito = UIColor.init(red: 0.2, green: 0.4, blue: 0.6, alpha: 1)  // platform colour, explicit init
+
+struct VistaConColoriAMano: View {
+    var body: some View {
+        VStack {
+            Text("Esadecimale").foregroundStyle(Color(hex: "#A1B2C3"))      // hex
+            Text("Componenti").foregroundStyle(Color(red: 0.9, green: 0, blue: 0.1)) // Color(red:
+            Text("Spazio").foregroundStyle(Color(.sRGB, red: 1, green: 0, blue: 0)) // Color(.sRGB
+            Text("Sistema").foregroundStyle(.red)                          // named colour
+            Text("Sistema").foregroundStyle(Color.blue)                    // named colour
+        }
+        .background(Color(nsColor: NSColor(srgbRed: 1, green: 1, blue: 1, alpha: 1))) // NSColor components
+        .tint(Color(uiColor: .systemOrange))                               // named system colour
+    }
+}

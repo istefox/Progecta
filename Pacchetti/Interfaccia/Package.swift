@@ -16,11 +16,19 @@ let package = Package(
             name: "Interfaccia",
             dependencies: [
                 "Dominio",
+            ],
+            resources: [
+                .process("Risorse"),
             ]
         ),
         .testTarget(
             name: "InterfacciaTests",
-            dependencies: ["Interfaccia"]
+            dependencies: ["Interfaccia", "Dominio"],
+            resources: [
+                // Copy of docs/Progecta_Mockup/Lotto_A_Sistema_di_design/tokens.json, the source
+                // of Strumenti/genera-gettoni.swift and of the coherence tests.
+                .copy("Risorse/tokens.json"),
+            ]
         ),
     ]
 )
