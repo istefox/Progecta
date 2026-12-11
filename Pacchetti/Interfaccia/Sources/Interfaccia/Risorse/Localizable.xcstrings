@@ -1,0 +1,546 @@
+{
+  "sourceLanguage" : "it",
+  "strings" : {
+    "barraLaterale.anagrafiche" : {
+      "comment" : "Sidebar item (proposal §3.2)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anagrafiche"
+          }
+        }
+      }
+    },
+    "barraLaterale.avanzamento" : {
+      "comment" : "Sidebar item (proposal §3.2)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avanzamento"
+          }
+        }
+      }
+    },
+    "barraLaterale.cartaNonAllineata" : {
+      "comment" : "Sidebar item (proposal §3.2)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Carta non allineata"
+          }
+        }
+      }
+    },
+    "barraLaterale.catalogo" : {
+      "comment" : "Sidebar item (proposal §3.2)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Catalogo"
+          }
+        }
+      }
+    },
+    "barraLaterale.cestino" : {
+      "comment" : "Sidebar item (proposal §3.2)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cestino"
+          }
+        }
+      }
+    },
+    "barraLaterale.daRiconfermare" : {
+      "comment" : "Sidebar item (proposal §3.2)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Da riconfermare"
+          }
+        }
+      }
+    },
+    "barraLaterale.gruppo.archivio" : {
+      "comment" : "Sidebar group title (design prompt §6)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Archivio"
+          }
+        }
+      }
+    },
+    "barraLaterale.gruppo.controlli" : {
+      "comment" : "Sidebar group title (design prompt §6)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Controlli"
+          }
+        }
+      }
+    },
+    "barraLaterale.gruppo.recenti" : {
+      "comment" : "Sidebar group title (design prompt §6)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recenti"
+          }
+        }
+      }
+    },
+    "barraLaterale.impostazioni" : {
+      "comment" : "Sidebar item (proposal §3.2)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impostazioni"
+          }
+        }
+      }
+    },
+    "barraLaterale.inArrivo" : {
+      "comment" : "Sidebar item (proposal §3.2)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In arrivo"
+          }
+        }
+      }
+    },
+    "barraLaterale.oggi" : {
+      "comment" : "Sidebar item (proposal §3.2)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oggi"
+          }
+        }
+      }
+    },
+    "barraLaterale.pratiche" : {
+      "comment" : "Sidebar item (proposal §3.2)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pratiche"
+          }
+        }
+      }
+    },
+    "barraLaterale.registroInvii" : {
+      "comment" : "Sidebar item (proposal §3.2)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registro invii"
+          }
+        }
+      }
+    },
+    "barraStrumenti.cattura" : {
+      "comment" : "Toolbar button (proposal §3.3)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+ Cattura"
+          }
+        }
+      }
+    },
+    "barraStrumenti.cerca" : {
+      "comment" : "Toolbar search field (proposal §3.3)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cerca"
+          }
+        }
+      }
+    },
+    "barraStrumenti.registraInvio" : {
+      "comment" : "Toolbar button (proposal §3.3)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registra invio"
+          }
+        }
+      }
+    },
+    "esito.annullata" : {
+      "comment" : "Esito name (proposal §2.2, Dominio.TipoEsito)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annullata"
+          }
+        }
+      }
+    },
+    "esito.aperta" : {
+      "comment" : "Esito name (proposal §2.2, Dominio.TipoEsito)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aperta"
+          }
+        }
+      }
+    },
+    "esito.persa" : {
+      "comment" : "Esito name (proposal §2.2, Dominio.TipoEsito)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Persa"
+          }
+        }
+      }
+    },
+    "esito.sospesa" : {
+      "comment" : "Esito name (proposal §2.2, Dominio.TipoEsito)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sospesa"
+          }
+        }
+      }
+    },
+    "esito.vinta" : {
+      "comment" : "Esito name (proposal §2.2, Dominio.TipoEsito)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vinta"
+          }
+        }
+      }
+    },
+    "fase.affinamento" : {
+      "comment" : "Fase name (proposal §2.2, Dominio.Fase)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Affinamento"
+          }
+        }
+      }
+    },
+    "fase.analisi" : {
+      "comment" : "Fase name (proposal §2.2, Dominio.Fase)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analisi"
+          }
+        }
+      }
+    },
+    "fase.collaudoERelazione" : {
+      "comment" : "Fase name (proposal §2.2, Dominio.Fase)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Collaudo e relazione"
+          }
+        }
+      }
+    },
+    "fase.conclusa" : {
+      "comment" : "Fase name (proposal §2.2, Dominio.Fase)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conclusa"
+          }
+        }
+      }
+    },
+    "fase.offerta" : {
+      "comment" : "Fase name (proposal §2.2, Dominio.Fase)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Offerta"
+          }
+        }
+      }
+    },
+    "fase.ordine" : {
+      "comment" : "Fase name (proposal §2.2, Dominio.Fase)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ordine"
+          }
+        }
+      }
+    },
+    "fase.produzioneEFornitura" : {
+      "comment" : "Fase name (proposal §2.2, Dominio.Fase)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Produzione e fornitura"
+          }
+        }
+      }
+    },
+    "fase.propostaTecnica" : {
+      "comment" : "Fase name (proposal §2.2, Dominio.Fase)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proposta tecnica"
+          }
+        }
+      }
+    },
+    "fase.raccoltaDati" : {
+      "comment" : "Fase name (proposal §2.2, Dominio.Fase)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raccolta dati"
+          }
+        }
+      }
+    },
+    "fase.richiesta" : {
+      "comment" : "Fase name (proposal §2.2, Dominio.Fase)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Richiesta"
+          }
+        }
+      }
+    },
+    "formattatori.giorniDiAttesa" : {
+      "comment" : "Waiting days, abbreviated: number of days",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "da %lld g"
+          }
+        }
+      }
+    },
+    "formattatori.giro" : {
+      "comment" : "Giro of phases 4 and 5: giro number",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "giro %lld"
+          }
+        }
+      }
+    },
+    "natura.daCatalogo" : {
+      "comment" : "Natura name (proposal §2.3 rule 4, Dominio.Natura)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Da catalogo"
+          }
+        }
+      }
+    },
+    "natura.daOfferta" : {
+      "comment" : "Natura name (proposal §2.3 rule 4, Dominio.Natura)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Da offerta"
+          }
+        }
+      }
+    },
+    "natura.daProva" : {
+      "comment" : "Natura name (proposal §2.3 rule 4, Dominio.Natura)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Da prova"
+          }
+        }
+      }
+    },
+    "natura.misurato" : {
+      "comment" : "Natura name (proposal §2.3 rule 4, Dominio.Natura)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Misurato"
+          }
+        }
+      }
+    },
+    "natura.stimato" : {
+      "comment" : "Natura name (proposal §2.3 rule 4, Dominio.Natura)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stimato"
+          }
+        }
+      }
+    },
+    "natura.teorico" : {
+      "comment" : "Natura name (proposal §2.3 rule 4, Dominio.Natura)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teorico"
+          }
+        }
+      }
+    },
+    "palla.cliente" : {
+      "comment" : "Palla name (proposal §2.2, Dominio.TipoPalla)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliente"
+          }
+        }
+      }
+    },
+    "palla.collega" : {
+      "comment" : "Palla name (proposal §2.2, Dominio.TipoPalla)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Collega"
+          }
+        }
+      }
+    },
+    "palla.fornitore" : {
+      "comment" : "Palla name (proposal §2.2, Dominio.TipoPalla)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fornitore"
+          }
+        }
+      }
+    },
+    "palla.io" : {
+      "comment" : "Palla name (proposal §2.2, Dominio.TipoPalla)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Io"
+          }
+        }
+      }
+    },
+    "palla.nessuno" : {
+      "comment" : "Palla name (proposal §2.2, Dominio.TipoPalla)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessuno"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
