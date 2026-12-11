@@ -29,7 +29,7 @@ private let vociAttese: [(String, String)] = [
     ("barraLaterale.gruppo.archivio", "Archivio"),
     ("barraLaterale.gruppo.recenti", "Recenti"),
     ("barraStrumenti.cerca", "Cerca"),
-    ("barraStrumenti.cattura", "+ Cattura"),
+    ("barraStrumenti.cattura", "Cattura"),
     ("barraStrumenti.registraInvio", "Registra invio"),
     ("formattatori.giorniDiAttesa", "da %lld g"),
     ("formattatori.giro", "giro %lld"),
@@ -70,6 +70,45 @@ private let vociPassoZero: [(String, String)] = [
     ("pulsanti.importaDaVibiso", "Importa da Vibiso"),
     ("pulsanti.nuovo", "Nuovo"),
 ]
+
+/// Entries added by ticket 0.9: toolbar names, Step 0 indicator states (decision D2) and the
+/// tooltips with the shortcuts of mockup B3.
+private let vociBarraStrumenti: [(String, String)] = [
+    ("barraStrumenti.telefonata", "Telefonata"),
+    ("barraStrumenti.posta", "Posta"),
+    ("barraStrumenti.icloud", "iCloud"),
+    ("barraStrumenti.posta.nonCollegata", "Posta non collegata"),
+    ("barraStrumenti.icloud.nonAttivo", "iCloud non attivo"),
+    ("barraStrumenti.cerca.scorciatoia", "Cmd+F"),
+    ("barraStrumenti.aiuto.cerca", "Cerca (Cmd+F)"),
+    ("barraStrumenti.aiuto.cattura", "Cattura (Cmd+N)"),
+    ("barraStrumenti.aiuto.registraInvio", "Registra invio (Cmd+Maiusc+I)"),
+    ("barraStrumenti.aiuto.telefonata", "Telefonata (Cmd+Maiusc+T)"),
+    ("barraStrumenti.aiuto.ispettore", "Ispettore (Cmd+I)"),
+]
+
+@Suite("Toolbar texts of ticket 0.9")
+struct TestiBarraStrumentiTests {
+    @Test("The compiled catalog holds every toolbar text", arguments: vociBarraStrumenti)
+    func vociDelCatalogo(chiave: String, testo: String) {
+        #expect(dalCatalogo(chiave) == testo)
+    }
+
+    @Test("Cattura has no plus in its text: the plus is the icon (decision D4)")
+    func catturaSenzaPiu() {
+        #expect(dalCatalogo("barraStrumenti.cattura") == "Cattura")
+        #expect(Testi.risolvi(Testi.BarraStrumenti.cattura) == "Cattura")
+    }
+
+    @Test("Accessors resolve to the catalog text")
+    func accessori() {
+        #expect(Testi.risolvi(Testi.BarraStrumenti.telefonata) == "Telefonata")
+        #expect(Testi.risolvi(Testi.BarraStrumenti.postaNonCollegata) == "Posta non collegata")
+        #expect(Testi.risolvi(Testi.BarraStrumenti.icloudNonAttivo) == "iCloud non attivo")
+        #expect(Testi.risolvi(Testi.BarraStrumenti.scorciatoiaCerca) == "Cmd+F")
+        #expect(Testi.risolvi(Testi.BarraStrumenti.aiutoIspettore) == "Ispettore (Cmd+I)")
+    }
+}
 
 @Suite("Step 0 texts of ticket 0.8")
 struct TestiPassoZeroTests {
@@ -121,7 +160,7 @@ struct CatalogoTests {
         #expect(Testi.risolvi(Testi.BarraLaterale.oggi) == "Oggi")
         #expect(Testi.risolvi(Testi.BarraLaterale.cartaNonAllineata) == "Carta non allineata")
         #expect(Testi.risolvi(Testi.BarraLaterale.gruppoRecenti) == "Recenti")
-        #expect(Testi.risolvi(Testi.BarraStrumenti.cattura) == "+ Cattura")
+        #expect(Testi.risolvi(Testi.BarraStrumenti.cattura) == "Cattura")
         #expect(Testi.risolvi(Testi.BarraStrumenti.registraInvio) == "Registra invio")
     }
 
