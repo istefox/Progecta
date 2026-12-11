@@ -22,7 +22,11 @@ let package = Package(
         ),
         .testTarget(
             name: "ArchivioTests",
-            dependencies: ["Archivio"]
+            dependencies: [
+                "Archivio",
+                "Dominio",
+                .product(name: "SQLiteData", package: "sqlite-data"),
+            ]
         ),
     ]
 )
