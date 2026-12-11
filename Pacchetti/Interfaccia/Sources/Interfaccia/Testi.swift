@@ -41,6 +41,79 @@ public enum Testi {
         public static var gruppoControlli: LocalizedStringResource { voce("barraLaterale.gruppo.controlli", "Controlli") }
         public static var gruppoArchivio: LocalizedStringResource { voce("barraLaterale.gruppo.archivio", "Archivio") }
         public static var gruppoRecenti: LocalizedStringResource { voce("barraLaterale.gruppo.recenti", "Recenti") }
+        /// Next to Impostazioni when the mail is not connected (mockup B2, decision R2).
+        public static var postaNonCollegata: LocalizedStringResource { voce("barraLaterale.postaNonCollegata", "Posta non collegata") }
+    }
+
+    /// Menu commands (proposal §3.4) and window controls.
+    public enum Comandi {
+        /// Shows or hides the inspector, Cmd+I.
+        public static var ispettore: LocalizedStringResource { voce("comandi.ispettore", "Ispettore") }
+        /// Closes the full-page Settings on iPad.
+        public static var chiudi: LocalizedStringResource { voce("comandi.chiudi", "Chiudi") }
+    }
+
+    /// Empty-state texts (decision of 10/12/2026 on ticket 0.8). `ora` is the time of the last
+    /// mail sync, already formatted as hh:mm.
+    public enum StatiVuoti {
+        public static var oggi: LocalizedStringResource { voce("statoVuoto.oggi", "Niente in sospeso.") }
+        public static func oggi(ultimaSincronizzazione ora: String) -> LocalizedStringResource {
+            voce("statoVuoto.oggi.sincronizzazione", "Niente in sospeso. Ultima sincronizzazione posta: \(ora).")
+        }
+        public static var pratiche: LocalizedStringResource {
+            voce("statoVuoto.pratiche", "Nessuna pratica. Creane una, oppure trascina qui una mail o un file.")
+        }
+        public static var praticheFiltro: LocalizedStringResource {
+            voce("statoVuoto.pratiche.filtro", "Nessuna pratica corrisponde al filtro.")
+        }
+        public static func inArrivoPosta(ultimaSincronizzazione ora: String) -> LocalizedStringResource {
+            voce("statoVuoto.inArrivo.posta", "Niente da assegnare. Ultima sincronizzazione posta: \(ora).")
+        }
+        public static var inArrivoPostaNonCollegata: LocalizedStringResource {
+            voce("statoVuoto.inArrivo.postaNonCollegata", "La posta non è collegata.")
+        }
+        public static var inArrivoCatture: LocalizedStringResource {
+            voce("statoVuoto.inArrivo.catture", "Nessuna cattura da classificare.")
+        }
+        public static var inArrivoRegistrazioni: LocalizedStringResource {
+            voce("statoVuoto.inArrivo.registrazioni", "Nessuna registrazione da collegare.")
+        }
+        public static var avanzamento: LocalizedStringResource { voce("statoVuoto.avanzamento", "Nessuna pratica da mostrare.") }
+        public static var avanzamentoFiltri: LocalizedStringResource {
+            voce("statoVuoto.avanzamento.filtri", "Nessuna pratica corrisponde ai filtri.")
+        }
+        public static var registroInvii: LocalizedStringResource {
+            voce("statoVuoto.registroInvii", "Nessun invio registrato. Gli invii compaiono qui quando li confermi in una pratica.")
+        }
+        public static var registroInviiFiltri: LocalizedStringResource {
+            voce("statoVuoto.registroInvii.filtri", "Nessun invio corrisponde ai filtri.")
+        }
+        public static var daRiconfermare: LocalizedStringResource { voce("statoVuoto.daRiconfermare", "Niente da riconfermare.") }
+        public static var cartaNonAllineata: LocalizedStringResource {
+            voce("statoVuoto.cartaNonAllineata", "Tutti i disegni in reparto corrispondono alla revisione approvata.")
+        }
+        public static var catalogo: LocalizedStringResource {
+            voce("statoVuoto.catalogo", "Il catalogo è vuoto. Importa i prodotti da Vibiso o da un CSV, oppure creane uno.")
+        }
+        public static var anagraficheClienti: LocalizedStringResource { voce("statoVuoto.anagrafiche.clienti", "Nessun cliente.") }
+        public static var anagraficheContatti: LocalizedStringResource { voce("statoVuoto.anagrafiche.contatti", "Nessun contatto.") }
+        public static var anagraficheColleghi: LocalizedStringResource { voce("statoVuoto.anagrafiche.colleghi", "Nessun collega.") }
+        public static var anagraficheFornitori: LocalizedStringResource { voce("statoVuoto.anagrafiche.fornitori", "Nessun fornitore.") }
+        public static var cestino: LocalizedStringResource {
+            voce("statoVuoto.cestino", "Il cestino è vuoto. Gli elementi eliminati restano qui 30 giorni.")
+        }
+        public static var ricercaGlobale: LocalizedStringResource { voce("statoVuoto.ricercaGlobale", "Nessun risultato.") }
+    }
+
+    /// Buttons of the empty states (decision of 10/12/2026 on ticket 0.8).
+    public enum Pulsanti {
+        public static var nuovaPratica: LocalizedStringResource { voce("pulsanti.nuovaPratica", "Nuova pratica") }
+        public static var mostraTutteLeAperte: LocalizedStringResource { voce("pulsanti.mostraTutteLeAperte", "Mostra tutte le aperte") }
+        public static var sincronizzaPostaOra: LocalizedStringResource { voce("pulsanti.sincronizzaPostaOra", "Sincronizza posta ora") }
+        public static var apriImpostazioni: LocalizedStringResource { voce("pulsanti.apriImpostazioni", "Apri Impostazioni") }
+        public static var azzeraFiltri: LocalizedStringResource { voce("pulsanti.azzeraFiltri", "Azzera filtri") }
+        public static var importaDaVibiso: LocalizedStringResource { voce("pulsanti.importaDaVibiso", "Importa da Vibiso") }
+        public static var nuovo: LocalizedStringResource { voce("pulsanti.nuovo", "Nuovo") }
     }
 
     /// Toolbar items (proposal §3.3).

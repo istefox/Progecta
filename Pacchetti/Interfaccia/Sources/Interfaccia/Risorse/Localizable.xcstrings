@@ -145,6 +145,18 @@
         }
       }
     },
+    "barraLaterale.postaNonCollegata" : {
+      "comment" : "Settings item in the sidebar, mail not connected (mockup B2, decision R2 of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Posta non collegata"
+          }
+        }
+      }
+    },
     "barraLaterale.pratiche" : {
       "comment" : "Sidebar item (proposal §3.2)",
       "extractionState" : "manual",
@@ -201,6 +213,30 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Registra invio"
+          }
+        }
+      }
+    },
+    "comandi.chiudi" : {
+      "comment" : "Closes the full-page Settings on iPad",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chiudi"
+          }
+        }
+      }
+    },
+    "comandi.ispettore" : {
+      "comment" : "Menu command that shows or hides the inspector, Cmd+I (proposal §3.4)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ispettore"
           }
         }
       }
@@ -537,6 +573,342 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nessuno"
+          }
+        }
+      }
+    },
+    "pulsanti.apriImpostazioni" : {
+      "comment" : "Empty state button of In arrivo · Posta, mail not connected",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apri Impostazioni"
+          }
+        }
+      }
+    },
+    "pulsanti.azzeraFiltri" : {
+      "comment" : "Empty state button, filters without results",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Azzera filtri"
+          }
+        }
+      }
+    },
+    "pulsanti.importaDaVibiso" : {
+      "comment" : "Empty state button of Catalogo",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importa da Vibiso"
+          }
+        }
+      }
+    },
+    "pulsanti.mostraTutteLeAperte" : {
+      "comment" : "Empty state button of Pratiche, filter without results",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostra tutte le aperte"
+          }
+        }
+      }
+    },
+    "pulsanti.nuovaPratica" : {
+      "comment" : "Empty state button of Pratiche",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nuova pratica"
+          }
+        }
+      }
+    },
+    "pulsanti.nuovo" : {
+      "comment" : "Empty state button of Anagrafiche",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nuovo"
+          }
+        }
+      }
+    },
+    "pulsanti.sincronizzaPostaOra" : {
+      "comment" : "Empty state button of In arrivo · Posta",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sincronizza posta ora"
+          }
+        }
+      }
+    },
+    "statoVuoto.anagrafiche.clienti" : {
+      "comment" : "Empty state of Anagrafiche, Clienti segment (decision of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessun cliente."
+          }
+        }
+      }
+    },
+    "statoVuoto.anagrafiche.colleghi" : {
+      "comment" : "Empty state of Anagrafiche, Colleghi segment (decision of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessun collega."
+          }
+        }
+      }
+    },
+    "statoVuoto.anagrafiche.contatti" : {
+      "comment" : "Empty state of Anagrafiche, Contatti segment (decision of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessun contatto."
+          }
+        }
+      }
+    },
+    "statoVuoto.anagrafiche.fornitori" : {
+      "comment" : "Empty state of Anagrafiche, Fornitori segment (decision of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessun fornitore."
+          }
+        }
+      }
+    },
+    "statoVuoto.avanzamento" : {
+      "comment" : "Empty state of Avanzamento, every view (decision of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessuna pratica da mostrare."
+          }
+        }
+      }
+    },
+    "statoVuoto.avanzamento.filtri" : {
+      "comment" : "Empty state of Avanzamento, filters without results (decision of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessuna pratica corrisponde ai filtri."
+          }
+        }
+      }
+    },
+    "statoVuoto.cartaNonAllineata" : {
+      "comment" : "Empty state of Carta non allineata (decision of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tutti i disegni in reparto corrispondono alla revisione approvata."
+          }
+        }
+      }
+    },
+    "statoVuoto.catalogo" : {
+      "comment" : "Empty state of Catalogo (decision of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il catalogo è vuoto. Importa i prodotti da Vibiso o da un CSV, oppure creane uno."
+          }
+        }
+      }
+    },
+    "statoVuoto.cestino" : {
+      "comment" : "Empty state of Cestino (decision of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il cestino è vuoto. Gli elementi eliminati restano qui 30 giorni."
+          }
+        }
+      }
+    },
+    "statoVuoto.daRiconfermare" : {
+      "comment" : "Empty state of Da riconfermare (decision of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niente da riconfermare."
+          }
+        }
+      }
+    },
+    "statoVuoto.inArrivo.catture" : {
+      "comment" : "Empty state of In arrivo · Catture (decision of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessuna cattura da classificare."
+          }
+        }
+      }
+    },
+    "statoVuoto.inArrivo.posta" : {
+      "comment" : "Empty state of In arrivo · Posta: time of the last mail sync, hh:mm (decision of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niente da assegnare. Ultima sincronizzazione posta: %@."
+          }
+        }
+      }
+    },
+    "statoVuoto.inArrivo.postaNonCollegata" : {
+      "comment" : "Empty state of In arrivo · Posta, mail not connected (decision of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La posta non è collegata."
+          }
+        }
+      }
+    },
+    "statoVuoto.inArrivo.registrazioni" : {
+      "comment" : "Empty state of In arrivo · Registrazioni (decision of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessuna registrazione da collegare."
+          }
+        }
+      }
+    },
+    "statoVuoto.oggi" : {
+      "comment" : "Empty state of Oggi in Step 0, without the mail time (decision D3 of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niente in sospeso."
+          }
+        }
+      }
+    },
+    "statoVuoto.oggi.sincronizzazione" : {
+      "comment" : "Empty state of Oggi (proposal §4.1): time of the last mail sync, hh:mm",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niente in sospeso. Ultima sincronizzazione posta: %@."
+          }
+        }
+      }
+    },
+    "statoVuoto.pratiche" : {
+      "comment" : "Empty state of Pratiche (decision of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessuna pratica. Creane una, oppure trascina qui una mail o un file."
+          }
+        }
+      }
+    },
+    "statoVuoto.pratiche.filtro" : {
+      "comment" : "Empty state of Pratiche, filter without results (decision of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessuna pratica corrisponde al filtro."
+          }
+        }
+      }
+    },
+    "statoVuoto.registroInvii" : {
+      "comment" : "Empty state of Registro invii (decision of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessun invio registrato. Gli invii compaiono qui quando li confermi in una pratica."
+          }
+        }
+      }
+    },
+    "statoVuoto.registroInvii.filtri" : {
+      "comment" : "Empty state of Registro invii, filters without results (decision of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessun invio corrisponde ai filtri."
+          }
+        }
+      }
+    },
+    "statoVuoto.ricercaGlobale" : {
+      "comment" : "Empty state of the global search (decision of 10/12/2026)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessun risultato."
           }
         }
       }
