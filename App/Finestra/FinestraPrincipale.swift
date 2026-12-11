@@ -45,12 +45,17 @@ struct FinestraPrincipale: View {
                 }
                 .toolbarBackground(.gettone(.sfondoFinestra), for: barraDiSistema)
                 .toolbarBackgroundVisibility(.visible, for: barraDiSistema)
+                .filoSottoBarra()
                 .inspector(isPresented: ispettoreInColonna) {
                     Ispettore()
+                        .filoSottoBarra()
                         .inspectorColumnWidth(larghezzaIspettore)
                 }
         }
         .stileColonne(disposizione)
+        // Focus ring and system controls in `accento` (2 pt ring, token `accento`), not the
+        // system blue: the app has no AccentColor asset, so the token is applied here.
+        .tint(.gettone(.accento))
         .onGeometryChange(for: CGSize.self) { $0.size } action: { dimensione = $0 }
         .task(id: disposizione) {
             // After the first layout pass: set during it, iPadOS shows the sidebar anyway.
@@ -141,6 +146,17 @@ struct FinestraPrincipale: View {
 }
 
 extension View {
+    /// 1 pt `separatore` line under the toolbar, as mockups B3, B7 and B8 draw it: the system
+    /// bar of macOS 26 and iPadOS 26 has none.
+    fileprivate func filoSottoBarra() -> some View {
+        safeAreaInset(edge: .top, spacing: 0) {
+            Rectangle()
+                .fill(.gettone(.separatore))
+                .frame(height: 1)
+                .accessibilityHidden(true)
+        }
+    }
+
     /// Three columns side by side (`balanced`); two columns with the sidebar sliding over the
     /// content (`prominentDetail`, mockup B8).
     @ViewBuilder

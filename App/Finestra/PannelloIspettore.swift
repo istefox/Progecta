@@ -52,7 +52,9 @@ struct PannelloIspettore: View {
         .background(.gettone(.sfondoIspettore))
         .clipShape(forma)
         .overlay { forma.stroke(.gettone(.bordoTenue), lineWidth: 1) }
-        .shadow(color: .gettone(.separatore), radius: Spaziatura.space24.valore)
+        // System shadow colour (no token for shadows): it darkens in both themes, as in mockup
+        // B8; `separatore` here made a light glow in the dark theme.
+        .shadow(radius: Spaziatura.space24.valore)
         .offset(y: trascinamento)
         .gesture(
             DragGesture()

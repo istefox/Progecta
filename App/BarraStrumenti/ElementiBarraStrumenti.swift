@@ -114,8 +114,9 @@ private struct PulsanteTestoBarra: View {
 }
 
 /// Button look of the bar (design prompt §5, mockup B3): filled `accento` with `su-accento`
-/// text, or 1 pt `bordo-controllo` outline with `testo-primario` text. `radius-6`, `controllo`
-/// high. A disabled button is drawn at `opacita-disattivo`, once.
+/// text, or 1 pt `bordo-controllo` outline with `testo-primario` text (no outline when icon
+/// only, mockup B8). `radius-6`, `controllo` high. A disabled button is drawn at
+/// `opacita-disattivo`, once.
 private struct StilePulsanteBarra: ButtonStyle {
     let primario: Bool
     let soloIcona: Bool
@@ -133,7 +134,8 @@ private struct StilePulsanteBarra: ButtonStyle {
                 let forma = RoundedRectangle(cornerRadius: Raggio.radius6.valore)
                 if primario {
                     forma.fill(.gettone(configuration.isPressed ? .accentoPremuto : .accento))
-                } else {
+                } else if !soloIcona {
+                    // Icon only (two columns): plain icon with no outline, as mockup B8 draws it.
                     forma.strokeBorder(.gettone(.bordoControllo), lineWidth: 1)
                 }
             }
